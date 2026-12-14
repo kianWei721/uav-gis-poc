@@ -26,3 +26,15 @@ deploy/nginx/gis-publishing.conf.staging
 *.b3dm
 *.glb
 *.gltf
+
+# Local secrets and runtime data (never commit)
+!.env.sample
+*.pfx
+*.keystore
+application-local.yml
+application-local.yaml
+application-local.properties
+*.sqlite
+*.sqlite3
+*.db
+*.dump
